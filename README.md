@@ -27,6 +27,7 @@ The ecosystem is being developed in layers:
 
 ## Documentation
 
+- **Parent organization:** https://github.com/e3-ecosystem
 - **Website:** https://e3ecosystem.com
 - **Whitepaper v1.2:** https://e3ecosystem.com/wp-content/uploads/2026/05/E³-Pulse-E3P-Whitepaper-2.pdf
 - **Etherscan:** https://etherscan.io/token/0x15Db47a37497DECAf0E41f9a822434DA110e078B
